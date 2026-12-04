@@ -1,0 +1,22 @@
+{
+  "name": "taly",
+  "version": "1.0.0",
+  "description": "Connect your Taly trade business to Grok Bot and Cursor web/cloud agents (not Cursor Desktop). View and manage projects, job cards, schedules, quotes, invoices, expenses, timesheets, contacts, notes, and tasks using your Taly manager account.",
+  "author": {
+    "name": "Taly",
+    "email": "support@talyup.io"
+  },
+  "homepage": "https://talyup.io",
+  "repository": "https://github.com/talyup/cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "taly",
+    "mcp",
+    "trades",
+    "job-management",
+    "scheduling",
+    "quoting",
+    "invoicing"
+  ],
+  "logo": "assets/logo.png"
+}

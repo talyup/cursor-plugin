@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "taly": {
+      "url": "https://mcp.talyup.io/mcp",
+      "auth": {
+        "CLIENT_ID": "https://talyup.io/oauth/grok-bot.json",
+        "scopes": [
+          "openid",
+          "profile",
+          "email",
+          "offline_access"
+        ]
+      }
+    }
+  }
+}
