@@ -1,8 +1,8 @@
 {
   "name": "taly",
   "displayName": "Taly",
-  "version": "1.0.1",
-  "description": "Connect your Taly trade business to Grok Bot and Cursor web/cloud agents (not Cursor Desktop). View and manage projects, job cards, schedules, quotes, invoices, expenses, timesheets, contacts, notes, and tasks using your Taly manager account.",
+  "version": "1.1.0",
+  "description": "Connect your Taly trade business to Grok Bot, Grok Build, and Cursor web/cloud agents (not Cursor Desktop). View and manage projects, job cards, schedules, quotes, invoices, expenses, timesheets, contacts, notes, and tasks using your Taly manager account.",
   "author": {
     "name": "Taly",
     "email": "support@talyup.io"

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "taly": {
+      "type": "http",
+      "url": "https://mcp.talyup.io/mcp"
+    }
+  }
+}
